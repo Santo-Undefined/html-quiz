@@ -1,2 +1,5 @@
-# html-quiz
-Simple quiz app to understand state keeping on server and client side
+# HTML-Quiz
+
+## Context
+
+A simple quiz app to understand server-side and client-side state keeping
